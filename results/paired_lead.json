@@ -1,0 +1,33 @@
+{
+ "case14": {
+  "both": 0,
+  "fused_only": 17,
+  "siloed_only": 0,
+  "paired_extra_lead_min": null,
+  "fused_earlier": 0,
+  "equal": 0,
+  "siloed_earlier": 0
+ },
+ "case30": {
+  "both": 0,
+  "fused_only": 0,
+  "siloed_only": 0,
+  "paired_extra_lead_min": null,
+  "fused_earlier": 0,
+  "equal": 0,
+  "siloed_earlier": 0
+ },
+ "case118": {
+  "both": 67,
+  "fused_only": 48,
+  "siloed_only": 0,
+  "paired_extra_lead_min": [
+   35.0,
+   30.0,
+   45.0
+  ],
+  "fused_earlier": 65,
+  "equal": 1,
+  "siloed_earlier": 1
+ }
+}

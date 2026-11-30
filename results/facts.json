@@ -1,0 +1,50 @@
+{
+ "case14": {
+  "buses": 14,
+  "branches": 20,
+  "load_buses": 11,
+  "generators": 5,
+  "measurements": 122,
+  "states": 27,
+  "dof": 95,
+  "chi2_thr": 129.97267872679876,
+  "sabotage_branch_index": 17,
+  "sabotage_from_bus_1based": 5,
+  "sabotage_to_bus_1based": 6,
+  "post_outage_max_at_45C": 1.2507359277355228,
+  "n_ratings_set_by_n1_rule": 12,
+  "base_load_MW": 258.99999999999994
+ },
+ "case30": {
+  "buses": 30,
+  "branches": 41,
+  "load_buses": 20,
+  "generators": 6,
+  "measurements": 254,
+  "states": 59,
+  "dof": 195,
+  "chi2_thr": 243.85952918908308,
+  "sabotage_branch_index": 28,
+  "sabotage_from_bus_1based": 21,
+  "sabotage_to_bus_1based": 22,
+  "post_outage_max_at_45C": 1.2457147018041883,
+  "n_ratings_set_by_n1_rule": 24,
+  "base_load_MW": 189.19999999999993
+ },
+ "case118": {
+  "buses": 118,
+  "branches": 186,
+  "load_buses": 99,
+  "generators": 54,
+  "measurements": 1098,
+  "states": 235,
+  "dof": 863,
+  "chi2_thr": 962.5792556528403,
+  "sabotage_branch_index": 181,
+  "sabotage_from_bus_1based": 68,
+  "sabotage_to_bus_1based": 69,
+  "post_outage_max_at_45C": 1.2548976100742155,
+  "n_ratings_set_by_n1_rule": 118,
+  "base_load_MW": 4242.0
+ }
+}

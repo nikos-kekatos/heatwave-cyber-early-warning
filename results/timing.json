@@ -1,0 +1,19 @@
+{
+ "machine": "arm64",
+ "python": "3.9.6",
+ "case14": {
+  "se_ms_median": 6.871541500000022,
+  "twin_pf_ms_median": 2.4041045000000594,
+  "monitor_us_per_step": 0.8032291999999996
+ },
+ "case30": {
+  "se_ms_median": 7.154728999999804,
+  "twin_pf_ms_median": 2.4495419999999157,
+  "monitor_us_per_step": 0.8385541500000038
+ },
+ "case118": {
+  "se_ms_median": 8.738375500000117,
+  "twin_pf_ms_median": 2.978313000000732,
+  "monitor_us_per_step": 0.8404375000000464
+ }
+}

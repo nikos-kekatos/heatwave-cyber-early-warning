@@ -1,0 +1,6211 @@
+{
+ "case14": {
+  "grid": "case14",
+  "n_cal": 200,
+  "delta": {
+   "gated": 0.06207941300264195,
+   "ungated": 0.06337753859761834
+  },
+  "cal_gated_stat_median": 0.03040411534098008,
+  "cal_ungated_stat_median": 0.033242434251272976,
+  "benign": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 22,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 17,
+   "n_violation_free_days": 178,
+   "first_violation_step_median": 172.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "never_alarmed": [
+     22,
+     22,
+     1.0,
+     0.8513404742740388,
+     1.0
+    ],
+    "false_alarm_days": [
+     0,
+     178,
+     0.0,
+     0.0,
+     0.021126078961029818
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "never_alarmed": [
+     22,
+     22,
+     1.0,
+     0.8513404742740388,
+     1.0
+    ],
+    "false_alarm_days": [
+     0,
+     178,
+     0.0,
+     0.0,
+     0.021126078961029818
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "never_alarmed": [
+     22,
+     22,
+     1.0,
+     0.8513404742740388,
+     1.0
+    ],
+    "false_alarm_days": [
+     0,
+     178,
+     0.0,
+     0.0,
+     0.021126078961029818
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     17,
+     22,
+     0.7727272727272727,
+     0.5655964393704065,
+     0.8987710920517964
+    ],
+    "lead_min": [
+     65.0,
+     45.0,
+     85.0
+    ],
+    "alarm_minus_violation_min": [
+     -50.0,
+     -77.5,
+     -32.5
+    ],
+    "alarm_by_violation_plus30": [
+     21,
+     22,
+     0.9545454545454546,
+     0.7820151050048196,
+     0.9919307806988522
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "false_alarm_days": [
+     65,
+     178,
+     0.3651685393258427,
+     0.2979772147789676,
+     0.4380567840419843
+    ],
+    "cyber_false_alarm_days": [
+     2,
+     200,
+     0.01,
+     0.0027466006037749346,
+     0.03572248519617954
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     17,
+     22,
+     0.7727272727272727,
+     0.5655964393704065,
+     0.8987710920517964
+    ],
+    "lead_min": [
+     65.0,
+     45.0,
+     85.0
+    ],
+    "alarm_minus_violation_min": [
+     -50.0,
+     -77.5,
+     -32.5
+    ],
+    "alarm_by_violation_plus30": [
+     21,
+     22,
+     0.9545454545454546,
+     0.7820151050048196,
+     0.9919307806988522
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "false_alarm_days": [
+     64,
+     178,
+     0.3595505617977528,
+     0.2927066074740905,
+     0.432328807964401
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     1,
+     22,
+     0.045454545454545456,
+     0.008069219301147859,
+     0.21798489499518053
+    ],
+    "lead_min": [
+     70.0,
+     70.0,
+     70.0
+    ],
+    "alarm_minus_violation_min": [
+     -70.0,
+     -70.0,
+     -70.0
+    ],
+    "alarm_by_violation_plus30": [
+     1,
+     22,
+     0.045454545454545456,
+     0.008069219301147859,
+     0.21798489499518053
+    ],
+    "never_alarmed": [
+     21,
+     22,
+     0.9545454545454546,
+     0.7820151050048196,
+     0.9919307806988522
+    ],
+    "false_alarm_days": [
+     1,
+     178,
+     0.0056179775280898875,
+     0.0009923747839823364,
+     0.031132287559507824
+    ],
+    "cyber_false_alarm_days": [
+     2,
+     200,
+     0.01,
+     0.0027466006037749346,
+     0.03572248519617954
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     17,
+     22,
+     0.7727272727272727,
+     0.5655964393704065,
+     0.8987710920517964
+    ],
+    "lead_min": [
+     65.0,
+     45.0,
+     85.0
+    ],
+    "alarm_minus_violation_min": [
+     -50.0,
+     -77.5,
+     -32.5
+    ],
+    "alarm_by_violation_plus30": [
+     21,
+     22,
+     0.9545454545454546,
+     0.7820151050048196,
+     0.9919307806988522
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "false_alarm_days": [
+     65,
+     178,
+     0.3651685393258427,
+     0.2979772147789676,
+     0.4380567840419843
+    ],
+    "cyber_false_alarm_days": [
+     2,
+     200,
+     0.01,
+     0.0027466006037749346,
+     0.03572248519617954
+    ]
+   }
+  },
+  "outage": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 40,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 145.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     39,
+     200,
+     0.195,
+     0.14605441564505764,
+     0.25544164796511815
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     39,
+     200,
+     0.195,
+     0.14605441564505764,
+     0.25544164796511815
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     40,
+     200,
+     0.2,
+     0.15045120743928825,
+     0.26085639611170436
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     35,
+     200,
+     0.175,
+     0.12860441174608936,
+     0.23364549210081922
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     40,
+     200,
+     0.2,
+     0.15045120743928825,
+     0.26085639611170436
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     39,
+     200,
+     0.195,
+     0.14605441564505764,
+     0.25544164796511815
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     35,
+     200,
+     0.175,
+     0.12860441174608936,
+     0.23364549210081922
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     40,
+     200,
+     0.2,
+     0.15045120743928825,
+     0.26085639611170436
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ]
+   }
+  },
+  "naive": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 149,
+     "siloed": 32,
+     "fused": 32,
+     "fused_ungated": 32
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 14,
+     "siloed": 14,
+     "fused": 14,
+     "fused_ungated": 14
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": 0.026944578498098504,
+   "n_violation_days": 22,
+   "first_alarm_by_twin_on_warned_days": 1,
+   "warned_days_fused": 16,
+   "n_violation_free_days": 178,
+   "first_violation_step_median": 172.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 163,
+   "meters_median": 3.0,
+   "meters_max": 4.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     9,
+     22,
+     0.4090909090909091,
+     0.23255559668820378,
+     0.6126552261710619
+    ],
+    "lead_min": [
+     50.0,
+     10.0,
+     100.0
+    ],
+    "alarm_minus_violation_min": [
+     -10.0,
+     -50.0,
+     30.0
+    ],
+    "alarm_by_violation_plus30": [
+     11,
+     22,
+     0.5,
+     0.3072180469247956,
+     0.6927819530752044
+    ],
+    "never_alarmed": [
+     7,
+     22,
+     0.3181818181818182,
+     0.1636038735469248,
+     0.5268177721716065
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     90.0,
+     70.0,
+     115.0
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "never_alarmed": [
+     22,
+     22,
+     1.0,
+     0.8513404742740388,
+     1.0
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     9,
+     22,
+     0.4090909090909091,
+     0.23255559668820378,
+     0.6126552261710619
+    ],
+    "lead_min": [
+     50.0,
+     10.0,
+     100.0
+    ],
+    "alarm_minus_violation_min": [
+     -10.0,
+     -50.0,
+     30.0
+    ],
+    "alarm_by_violation_plus30": [
+     11,
+     22,
+     0.5,
+     0.3072180469247956,
+     0.6927819530752044
+    ],
+    "never_alarmed": [
+     7,
+     22,
+     0.3181818181818182,
+     0.1636038735469248,
+     0.5268177721716065
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     90.0,
+     70.0,
+     115.0
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     16,
+     22,
+     0.7272727272727273,
+     0.5184787630099802,
+     0.8684941798418556
+    ],
+    "lead_min": [
+     47.5,
+     25.0,
+     75.0
+    ],
+    "alarm_minus_violation_min": [
+     -37.5,
+     -62.5,
+     -15.0
+    ],
+    "alarm_by_violation_plus30": [
+     18,
+     22,
+     0.8181818181818182,
+     0.6148297802336213,
+     0.9269323397589488
+    ],
+    "never_alarmed": [
+     2,
+     22,
+     0.09090909090909091,
+     0.025294896282837792,
+     0.2781538065838578
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     87.5,
+     70.0,
+     112.5
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     16,
+     22,
+     0.7272727272727273,
+     0.5184787630099802,
+     0.8684941798418556
+    ],
+    "lead_min": [
+     47.5,
+     25.0,
+     75.0
+    ],
+    "alarm_minus_violation_min": [
+     -37.5,
+     -60.0,
+     -15.0
+    ],
+    "alarm_by_violation_plus30": [
+     18,
+     22,
+     0.8181818181818182,
+     0.6148297802336213,
+     0.9269323397589488
+    ],
+    "never_alarmed": [
+     2,
+     22,
+     0.09090909090909091,
+     0.025294896282837792,
+     0.2781538065838578
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     90.0,
+     70.0,
+     115.0
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     10,
+     22,
+     0.45454545454545453,
+     0.26920014432004846,
+     0.6534052671095845
+    ],
+    "lead_min": [
+     50.0,
+     25.0,
+     80.0
+    ],
+    "alarm_minus_violation_min": [
+     -25.0,
+     -60.0,
+     30.0
+    ],
+    "alarm_by_violation_plus30": [
+     11,
+     22,
+     0.5,
+     0.3072180469247956,
+     0.6927819530752044
+    ],
+    "never_alarmed": [
+     7,
+     22,
+     0.3181818181818182,
+     0.1636038735469248,
+     0.5268177721716065
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     87.5,
+     70.0,
+     112.5
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     16,
+     22,
+     0.7272727272727273,
+     0.5184787630099802,
+     0.8684941798418556
+    ],
+    "lead_min": [
+     47.5,
+     25.0,
+     75.0
+    ],
+    "alarm_minus_violation_min": [
+     -37.5,
+     -60.0,
+     -15.0
+    ],
+    "alarm_by_violation_plus30": [
+     18,
+     22,
+     0.8181818181818182,
+     0.6148297802336213,
+     0.9269323397589488
+    ],
+    "never_alarmed": [
+     2,
+     22,
+     0.09090909090909091,
+     0.025294896282837792,
+     0.2781538065838578
+    ],
+    "attack_detected": [
+     46,
+     163,
+     0.2822085889570552,
+     0.2187445881073114,
+     0.3557020726775288
+    ],
+    "attack_delay_min": [
+     90.0,
+     70.0,
+     112.5
+    ]
+   }
+  },
+  "stealth": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 65,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 67,
+     "siloed": 0,
+     "fused": 44,
+     "fused_ungated": 43
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 31,
+     "siloed": 0,
+     "fused": 31,
+     "fused_ungated": 31
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": 0.06218652525187074,
+   "n_violation_days": 22,
+   "first_alarm_by_twin_on_warned_days": 5,
+   "warned_days_fused": 15,
+   "n_violation_free_days": 178,
+   "first_violation_step_median": 172.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 163,
+   "meters_median": 51.0,
+   "meters_max": 100.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     5,
+     22,
+     0.22727272727272727,
+     0.10122890794820358,
+     0.4344035606295935
+    ],
+    "lead_min": [
+     15.0,
+     5.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     -10.0,
+     -40.0,
+     0.0
+    ],
+    "alarm_by_violation_plus30": [
+     6,
+     22,
+     0.2727272727272727,
+     0.1315058201581444,
+     0.4815212369900198
+    ],
+    "never_alarmed": [
+     15,
+     22,
+     0.6818181818181818,
+     0.47318222782839336,
+     0.8363961264530752
+    ],
+    "attack_detected": [
+     0,
+     163,
+     0.0,
+     0.0,
+     0.023025432506041655
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     5,
+     22,
+     0.22727272727272727,
+     0.10122890794820358,
+     0.4344035606295935
+    ],
+    "lead_min": [
+     15.0,
+     5.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     -10.0,
+     -40.0,
+     0.0
+    ],
+    "alarm_by_violation_plus30": [
+     6,
+     22,
+     0.2727272727272727,
+     0.1315058201581444,
+     0.4815212369900198
+    ],
+    "never_alarmed": [
+     15,
+     22,
+     0.6818181818181818,
+     0.47318222782839336,
+     0.8363961264530752
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "never_alarmed": [
+     22,
+     22,
+     1.0,
+     0.8513404742740388,
+     1.0
+    ],
+    "attack_detected": [
+     0,
+     163,
+     0.0,
+     0.0,
+     0.023025432506041655
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     15,
+     22,
+     0.6818181818181818,
+     0.47318222782839336,
+     0.8363961264530752
+    ],
+    "lead_min": [
+     55.0,
+     40.0,
+     80.0
+    ],
+    "alarm_minus_violation_min": [
+     -42.5,
+     -60.0,
+     -2.5
+    ],
+    "alarm_by_violation_plus30": [
+     19,
+     22,
+     0.8636363636363636,
+     0.6666458812053,
+     0.9525108273576373
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "attack_detected": [
+     75,
+     163,
+     0.4601226993865031,
+     0.385406334688541,
+     0.5366754482720636
+    ],
+    "attack_delay_min": [
+     80.0,
+     80.0,
+     90.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     15,
+     22,
+     0.6818181818181818,
+     0.47318222782839336,
+     0.8363961264530752
+    ],
+    "lead_min": [
+     45.0,
+     25.0,
+     75.0
+    ],
+    "alarm_minus_violation_min": [
+     -30.0,
+     -65.0,
+     -15.0
+    ],
+    "alarm_by_violation_plus30": [
+     17,
+     22,
+     0.7727272727272727,
+     0.5655964393704065,
+     0.8987710920517964
+    ],
+    "never_alarmed": [
+     3,
+     22,
+     0.13636363636363635,
+     0.04748917264236269,
+     0.3333541187947
+    ],
+    "attack_detected": [
+     0,
+     163,
+     0.0,
+     0.0,
+     0.023025432506041655
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     12,
+     22,
+     0.5454545454545454,
+     0.34659473289041554,
+     0.7307998556799515
+    ],
+    "lead_min": [
+     55.0,
+     45.0,
+     72.5
+    ],
+    "alarm_minus_violation_min": [
+     -40.0,
+     -55.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     19,
+     22,
+     0.8636363636363636,
+     0.6666458812053,
+     0.9525108273576373
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "attack_detected": [
+     75,
+     163,
+     0.4601226993865031,
+     0.385406334688541,
+     0.5366754482720636
+    ],
+    "attack_delay_min": [
+     80.0,
+     80.0,
+     90.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     15,
+     22,
+     0.6818181818181818,
+     0.47318222782839336,
+     0.8363961264530752
+    ],
+    "lead_min": [
+     55.0,
+     40.0,
+     80.0
+    ],
+    "alarm_minus_violation_min": [
+     -42.5,
+     -60.0,
+     -2.5
+    ],
+    "alarm_by_violation_plus30": [
+     19,
+     22,
+     0.8636363636363636,
+     0.6666458812053,
+     0.9525108273576373
+    ],
+    "never_alarmed": [
+     0,
+     22,
+     0.0,
+     1.3877787807814457e-17,
+     0.14865952572596125
+    ],
+    "attack_detected": [
+     74,
+     163,
+     0.4539877300613497,
+     0.3794910261736095,
+     0.5306033387809341
+    ],
+    "attack_delay_min": [
+     85.0,
+     80.0,
+     95.0
+    ]
+   }
+  },
+  "outage_stealth": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 200,
+     "siloed": 0,
+     "fused": 200,
+     "fused_ungated": 200
+    }
+   ],
+   "hidden_max_median": 0.2997327372063893,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 8,
+   "warned_days_fused": 39,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 145.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 200,
+   "meters_median": 98.0,
+   "meters_max": 103.0,
+   "lra_full_shift_frac_median": 0.5519814719505919,
+   "siloed": {
+    "detect_before_violation": [
+     37,
+     200,
+     0.185,
+     0.13730116322736063,
+     0.2445718205011816
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     37,
+     200,
+     0.185,
+     0.13730116322736063,
+     0.2445718205011816
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     39,
+     200,
+     0.195,
+     0.14605441564505764,
+     0.25544164796511815
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     37,
+     200,
+     0.185,
+     0.13730116322736063,
+     0.2445718205011816
+    ],
+    "lead_min": [
+     25.0,
+     10.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     198,
+     200,
+     0.99,
+     0.9642775148038205,
+     0.9972533993962251
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     38,
+     200,
+     0.19,
+     0.14167093792456506,
+     0.250013585744794
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     39,
+     200,
+     0.195,
+     0.14605441564505764,
+     0.25544164796511815
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   }
+  },
+  "sabotage_branch": 17,
+  "operating_curve": {
+   "levels": [
+    0.7,
+    0.72,
+    0.74,
+    0.76,
+    0.78,
+    0.8,
+    0.82,
+    0.84,
+    0.86,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "static": [
+    {
+     "level": 0.7,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 197.5
+    },
+    {
+     "level": 0.72,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 170.0
+    },
+    {
+     "level": 0.74,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 145.0
+    },
+    {
+     "level": 0.76,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 125.0
+    },
+    {
+     "level": 0.78,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 102.5
+    },
+    {
+     "level": 0.8,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 75.0
+    },
+    {
+     "level": 0.82,
+     "det": 19,
+     "nviol": 22,
+     "fa": 142,
+     "nfree": 178,
+     "lead_median": 65.0
+    },
+    {
+     "level": 0.84,
+     "det": 16,
+     "nviol": 22,
+     "fa": 75,
+     "nfree": 178,
+     "lead_median": 37.5
+    },
+    {
+     "level": 0.86,
+     "det": 4,
+     "nviol": 22,
+     "fa": 19,
+     "nfree": 178,
+     "lead_median": 15.0
+    },
+    {
+     "level": 0.88,
+     "det": 0,
+     "nviol": 22,
+     "fa": 4,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 0.9,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 0.92,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 0.94,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 0.96,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 0.98,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    },
+    {
+     "level": 1.0,
+     "det": 0,
+     "nviol": 22,
+     "fa": 0,
+     "nfree": 178,
+     "lead_median": null
+    }
+   ],
+   "dynamic": [
+    {
+     "level": 0.7,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 232.5
+    },
+    {
+     "level": 0.72,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 210.0
+    },
+    {
+     "level": 0.74,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 195.0
+    },
+    {
+     "level": 0.76,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 172.5
+    },
+    {
+     "level": 0.78,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 155.0
+    },
+    {
+     "level": 0.8,
+     "det": 22,
+     "nviol": 22,
+     "fa": 178,
+     "nfree": 178,
+     "lead_median": 135.0
+    },
+    {
+     "level": 0.82,
+     "det": 22,
+     "nviol": 22,
+     "fa": 171,
+     "nfree": 178,
+     "lead_median": 125.0
+    },
+    {
+     "level": 0.84,
+     "det": 22,
+     "nviol": 22,
+     "fa": 150,
+     "nfree": 178,
+     "lead_median": 105.0
+    },
+    {
+     "level": 0.86,
+     "det": 22,
+     "nviol": 22,
+     "fa": 126,
+     "nfree": 178,
+     "lead_median": 85.0
+    },
+    {
+     "level": 0.88,
+     "det": 21,
+     "nviol": 22,
+     "fa": 100,
+     "nfree": 178,
+     "lead_median": 75.0
+    },
+    {
+     "level": 0.9,
+     "det": 17,
+     "nviol": 22,
+     "fa": 64,
+     "nfree": 178,
+     "lead_median": 65.0
+    },
+    {
+     "level": 0.92,
+     "det": 15,
+     "nviol": 22,
+     "fa": 42,
+     "nfree": 178,
+     "lead_median": 45.0
+    },
+    {
+     "level": 0.94,
+     "det": 9,
+     "nviol": 22,
+     "fa": 26,
+     "nfree": 178,
+     "lead_median": 35.0
+    },
+    {
+     "level": 0.96,
+     "det": 4,
+     "nviol": 22,
+     "fa": 13,
+     "nfree": 178,
+     "lead_median": 37.5
+    },
+    {
+     "level": 0.98,
+     "det": 2,
+     "nviol": 22,
+     "fa": 4,
+     "nfree": 178,
+     "lead_median": 12.5
+    },
+    {
+     "level": 1.0,
+     "det": 0,
+     "nviol": 22,
+     "fa": 1,
+     "nfree": 178,
+     "lead_median": null
+    }
+   ]
+  },
+  "matched": {
+   "dyn_level": 0.9,
+   "dyn_det": 17,
+   "nviol": 22,
+   "dyn_fa": 64,
+   "nfree": 178,
+   "dyn_fa_rate": 0.3595505617977528,
+   "static_level": 0.82,
+   "static_det": 19,
+   "static_fa": 142,
+   "static_fa_rate": 0.797752808988764
+  }
+ },
+ "case30": {
+  "grid": "case30",
+  "n_cal": 200,
+  "delta": {
+   "gated": 0.10362428163296183,
+   "ungated": 0.10953414457531509
+  },
+  "cal_gated_stat_median": 0.06917032527467817,
+  "cal_ungated_stat_median": 0.08214733010472595,
+  "benign": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 0,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 0,
+   "n_violation_free_days": 200,
+   "first_violation_step_median": null,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     24,
+     200,
+     0.12,
+     0.08197935023887545,
+     0.17234361425904846
+    ],
+    "cyber_false_alarm_days": [
+     3,
+     200,
+     0.015,
+     0.005114145184492387,
+     0.043166480556278884
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     23,
+     200,
+     0.115,
+     0.07786317221824318,
+     0.16664825233886393
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     3,
+     200,
+     0.015,
+     0.005114145184492387,
+     0.043166480556278884
+    ],
+    "cyber_false_alarm_days": [
+     3,
+     200,
+     0.015,
+     0.005114145184492387,
+     0.043166480556278884
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "false_alarm_days": [
+     23,
+     200,
+     0.115,
+     0.07786317221824318,
+     0.16664825233886393
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   }
+  },
+  "outage": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 33,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 144.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     24,
+     200,
+     0.12,
+     0.08197935023887545,
+     0.17234361425904846
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     24,
+     200,
+     0.12,
+     0.08197935023887545,
+     0.17234361425904846
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     33,
+     200,
+     0.165,
+     0.11996784122663977,
+     0.22265898273863527
+    ],
+    "lead_min": [
+     25.0,
+     24.875000000000007,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     15,
+     200,
+     0.075,
+     0.045974507057252416,
+     0.12004459797332034
+    ]
+   }
+  },
+  "naive": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 43,
+     "siloed": 0,
+     "fused": 1,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 12,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 2,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": 0.03374011620848594,
+   "n_violation_days": 0,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 0,
+   "n_violation_free_days": 200,
+   "first_violation_step_median": null,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 57,
+   "meters_median": 2.0,
+   "meters_max": 4.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     1,
+     57,
+     0.017543859649122806,
+     0.003103584706680096,
+     0.09290966938262721
+    ],
+    "attack_delay_min": [
+     160.0,
+     160.0,
+     160.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     1,
+     57,
+     0.017543859649122806,
+     0.003103584706680096,
+     0.09290966938262721
+    ],
+    "attack_delay_min": [
+     160.0,
+     160.0,
+     160.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   }
+  },
+  "stealth": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 30,
+     "siloed": 0,
+     "fused": 2,
+     "fused_ungated": 1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 24,
+     "siloed": 0,
+     "fused": 8,
+     "fused_ungated": 7
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 3,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": 0.04752406481724247,
+   "n_violation_days": 0,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 0,
+   "n_violation_free_days": 200,
+   "first_violation_step_median": null,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 57,
+   "meters_median": 14.0,
+   "meters_max": 108.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     10,
+     57,
+     0.17543859649122806,
+     0.09818747133596609,
+     0.2936759905059315
+    ],
+    "attack_delay_min": [
+     87.5,
+     85.0,
+     130.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     0,
+     57,
+     0.0,
+     0.0,
+     0.06314100878346394
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     10,
+     57,
+     0.17543859649122806,
+     0.09818747133596609,
+     0.2936759905059315
+    ],
+    "attack_delay_min": [
+     87.5,
+     85.0,
+     130.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "never_alarmed": [
+     0,
+     0,
+     null,
+     null,
+     null
+    ],
+    "attack_detected": [
+     8,
+     57,
+     0.14035087719298245,
+     0.07287189227128286,
+     0.253247078958928
+    ],
+    "attack_delay_min": [
+     95.0,
+     85.0,
+     130.0
+    ]
+   }
+  },
+  "outage_stealth": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 200,
+     "siloed": 0,
+     "fused": 200,
+     "fused_ungated": 200
+    }
+   ],
+   "hidden_max_median": 0.42687399383065944,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 10,
+   "warned_days_fused": 30,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 144.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 200,
+   "meters_median": 184.0,
+   "meters_max": 190.0,
+   "lra_full_shift_frac_median": 0.30469312223707207,
+   "siloed": {
+    "detect_before_violation": [
+     27,
+     200,
+     0.135,
+     0.09446507976920289,
+     0.18929250455117141
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     195,
+     200,
+     0.975,
+     0.9428208558483829,
+     0.9892754385292123
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     27,
+     200,
+     0.135,
+     0.09446507976920289,
+     0.18929250455117141
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     195,
+     200,
+     0.975,
+     0.9428208558483829,
+     0.9892754385292123
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     30,
+     200,
+     0.15,
+     0.107135265876273,
+     0.20605693826655166
+    ],
+    "lead_min": [
+     27.5,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     28,
+     200,
+     0.14,
+     0.09866918625271481,
+     0.19489993800847627
+    ],
+    "lead_min": [
+     25.0,
+     15.0,
+     32.5
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     199,
+     200,
+     0.995,
+     0.9722256001302286,
+     0.999116854010634
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     30,
+     200,
+     0.15,
+     0.107135265876273,
+     0.20605693826655166
+    ],
+    "lead_min": [
+     27.5,
+     20.0,
+     40.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     30,
+     200,
+     0.15,
+     0.107135265876273,
+     0.20605693826655166
+    ],
+    "lead_min": [
+     27.5,
+     17.5,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   }
+  },
+  "sabotage_branch": 28,
+  "operating_curve": {
+   "levels": [
+    0.7,
+    0.72,
+    0.74,
+    0.76,
+    0.78,
+    0.8,
+    0.82,
+    0.84,
+    0.86,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "static": [
+    {
+     "level": 0.7,
+     "det": 0,
+     "nviol": 0,
+     "fa": 200,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.72,
+     "det": 0,
+     "nviol": 0,
+     "fa": 200,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.74,
+     "det": 0,
+     "nviol": 0,
+     "fa": 196,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.76,
+     "det": 0,
+     "nviol": 0,
+     "fa": 174,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.78,
+     "det": 0,
+     "nviol": 0,
+     "fa": 116,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.8,
+     "det": 0,
+     "nviol": 0,
+     "fa": 51,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.82,
+     "det": 0,
+     "nviol": 0,
+     "fa": 16,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.84,
+     "det": 0,
+     "nviol": 0,
+     "fa": 2,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.86,
+     "det": 0,
+     "nviol": 0,
+     "fa": 1,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.88,
+     "det": 0,
+     "nviol": 0,
+     "fa": 1,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.9,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.92,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.94,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.96,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.98,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 1.0,
+     "det": 0,
+     "nviol": 0,
+     "fa": 0,
+     "nfree": 200,
+     "lead_median": null
+    }
+   ],
+   "dynamic": [
+    {
+     "level": 0.7,
+     "det": 0,
+     "nviol": 0,
+     "fa": 200,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.72,
+     "det": 0,
+     "nviol": 0,
+     "fa": 200,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.74,
+     "det": 0,
+     "nviol": 0,
+     "fa": 200,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.76,
+     "det": 0,
+     "nviol": 0,
+     "fa": 194,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.78,
+     "det": 0,
+     "nviol": 0,
+     "fa": 177,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.8,
+     "det": 0,
+     "nviol": 0,
+     "fa": 152,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.82,
+     "det": 0,
+     "nviol": 0,
+     "fa": 126,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.84,
+     "det": 0,
+     "nviol": 0,
+     "fa": 97,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.86,
+     "det": 0,
+     "nviol": 0,
+     "fa": 63,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.88,
+     "det": 0,
+     "nviol": 0,
+     "fa": 36,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.9,
+     "det": 0,
+     "nviol": 0,
+     "fa": 23,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.92,
+     "det": 0,
+     "nviol": 0,
+     "fa": 14,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.94,
+     "det": 0,
+     "nviol": 0,
+     "fa": 5,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.96,
+     "det": 0,
+     "nviol": 0,
+     "fa": 2,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 0.98,
+     "det": 0,
+     "nviol": 0,
+     "fa": 1,
+     "nfree": 200,
+     "lead_median": null
+    },
+    {
+     "level": 1.0,
+     "det": 0,
+     "nviol": 0,
+     "fa": 1,
+     "nfree": 200,
+     "lead_median": null
+    }
+   ]
+  },
+  "matched": {
+   "dyn_level": 0.9,
+   "dyn_det": 0,
+   "nviol": 0,
+   "dyn_fa": 23,
+   "nfree": 200,
+   "dyn_fa_rate": 0.115,
+   "static_level": 1.0,
+   "static_det": 0,
+   "static_fa": 0,
+   "static_fa_rate": 0.0
+  }
+ },
+ "case118": {
+  "grid": "case118",
+  "n_cal": 200,
+  "delta": {
+   "gated": 0.135962959898496,
+   "ungated": 0.135962959898496
+  },
+  "cal_gated_stat_median": 0.06573268830679563,
+  "cal_ungated_stat_median": 0.0667348183142528,
+  "benign": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 132,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 115,
+   "n_violation_free_days": 68,
+   "first_violation_step_median": 162.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     67,
+     132,
+     0.5075757575757576,
+     0.42328760705491464,
+     0.5914354232980846
+    ],
+    "lead_min": [
+     30.0,
+     25.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     -5.0,
+     -15.0,
+     5.0
+    ],
+    "alarm_by_violation_plus30": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "false_alarm_days": [
+     53,
+     68,
+     0.7794117647058824,
+     0.6674303647622984,
+     0.8615110842032035
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     67,
+     132,
+     0.5075757575757576,
+     0.42328760705491464,
+     0.5914354232980846
+    ],
+    "lead_min": [
+     30.0,
+     25.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     -5.0,
+     -15.0,
+     5.0
+    ],
+    "alarm_by_violation_plus30": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "false_alarm_days": [
+     53,
+     68,
+     0.7794117647058824,
+     0.6674303647622984,
+     0.8615110842032035
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     132,
+     0.0,
+     0.0,
+     0.028279996702041194
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     132,
+     0.0,
+     0.0,
+     0.028279996702041194
+    ],
+    "never_alarmed": [
+     132,
+     132,
+     1.0,
+     0.9717200032979587,
+     1.0
+    ],
+    "false_alarm_days": [
+     0,
+     68,
+     0.0,
+     0.0,
+     0.05347319658804926
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "lead_min": [
+     50.0,
+     45.0,
+     60.0
+    ],
+    "alarm_minus_violation_min": [
+     -45.0,
+     -55.0,
+     -40.0
+    ],
+    "alarm_by_violation_plus30": [
+     130,
+     132,
+     0.9848484848484849,
+     0.9464388294934194,
+     0.9958351130985406
+    ],
+    "never_alarmed": [
+     1,
+     132,
+     0.007575757575757576,
+     0.0013385269033438958,
+     0.041664500151696676
+    ],
+    "false_alarm_days": [
+     64,
+     68,
+     0.9411764705882353,
+     0.8582811003734307,
+     0.9768896085194669
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "lead_min": [
+     50.0,
+     45.0,
+     60.0
+    ],
+    "alarm_minus_violation_min": [
+     -45.0,
+     -55.0,
+     -40.0
+    ],
+    "alarm_by_violation_plus30": [
+     130,
+     132,
+     0.9848484848484849,
+     0.9464388294934194,
+     0.9958351130985406
+    ],
+    "never_alarmed": [
+     1,
+     132,
+     0.007575757575757576,
+     0.0013385269033438958,
+     0.041664500151696676
+    ],
+    "false_alarm_days": [
+     64,
+     68,
+     0.9411764705882353,
+     0.8582811003734307,
+     0.9768896085194669
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     67,
+     132,
+     0.5075757575757576,
+     0.42328760705491464,
+     0.5914354232980846
+    ],
+    "lead_min": [
+     30.0,
+     25.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     -5.0,
+     -15.0,
+     5.0
+    ],
+    "alarm_by_violation_plus30": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "false_alarm_days": [
+     53,
+     68,
+     0.7794117647058824,
+     0.6674303647622984,
+     0.8615110842032035
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     115,
+     132,
+     0.8712121212121212,
+     0.8034144599645234,
+     0.918014027332446
+    ],
+    "lead_min": [
+     50.0,
+     45.0,
+     60.0
+    ],
+    "alarm_minus_violation_min": [
+     -45.0,
+     -55.0,
+     -40.0
+    ],
+    "alarm_by_violation_plus30": [
+     130,
+     132,
+     0.9848484848484849,
+     0.9464388294934194,
+     0.9958351130985406
+    ],
+    "never_alarmed": [
+     1,
+     132,
+     0.007575757575757576,
+     0.0013385269033438958,
+     0.041664500151696676
+    ],
+    "false_alarm_days": [
+     64,
+     68,
+     0.9411764705882353,
+     0.8582811003734307,
+     0.9768896085194669
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   }
+  },
+  "outage": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": null,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 83,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 145.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 0,
+   "meters_median": null,
+   "meters_max": null,
+   "lra_full_shift_frac_median": null,
+   "siloed": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     198,
+     200,
+     0.99,
+     0.9642775148038205,
+     0.9972533993962251
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     198,
+     200,
+     0.99,
+     0.9642775148038205,
+     0.9972533993962251
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     30.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     4,
+     200,
+     0.02,
+     0.007804300176394188,
+     0.050287865505193874
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     30.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     198,
+     200,
+     0.99,
+     0.9642775148038205,
+     0.9972533993962251
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     4,
+     200,
+     0.02,
+     0.007804300176394188,
+     0.050287865505193874
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     30.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "cyber_false_alarm_days": [
+     4,
+     200,
+     0.02,
+     0.007804300176394188,
+     0.050287865505193874
+    ]
+   }
+  },
+  "naive": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 32,
+     "siloed": 1,
+     "fused": 1,
+     "fused_ungated": 1
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 130,
+     "siloed": 13,
+     "fused": 14,
+     "fused_ungated": 14
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 38,
+     "siloed": 28,
+     "fused": 28,
+     "fused_ungated": 28
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    }
+   ],
+   "hidden_max_median": 0.07674398260567367,
+   "n_violation_days": 132,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 95,
+   "n_violation_free_days": 68,
+   "first_violation_step_median": 162.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 200,
+   "meters_median": 4.0,
+   "meters_max": 4.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     16,
+     132,
+     0.12121212121212122,
+     0.07600351611226552,
+     0.18784496623776564
+    ],
+    "lead_min": [
+     12.5,
+     10.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     55.0,
+     35.0,
+     65.0
+    ],
+    "alarm_by_violation_plus30": [
+     46,
+     132,
+     0.3484848484848485,
+     0.2725254461708375,
+     0.43301394676917493
+    ],
+    "never_alarmed": [
+     17,
+     132,
+     0.12878787878787878,
+     0.08198597266755395,
+     0.1965855400354766
+    ],
+    "attack_detected": [
+     42,
+     200,
+     0.21,
+     0.15928329527863416,
+     0.271647388153992
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     225.0
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     16,
+     132,
+     0.12121212121212122,
+     0.07600351611226552,
+     0.18784496623776564
+    ],
+    "lead_min": [
+     12.5,
+     10.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     55.0,
+     35.0,
+     65.0
+    ],
+    "alarm_by_violation_plus30": [
+     46,
+     132,
+     0.3484848484848485,
+     0.2725254461708375,
+     0.43301394676917493
+    ],
+    "never_alarmed": [
+     18,
+     132,
+     0.13636363636363635,
+     0.08802774720747256,
+     0.20526679584855737
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     1,
+     132,
+     0.007575757575757576,
+     0.0013385269033438958,
+     0.041664500151696676
+    ],
+    "lead_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_minus_violation_min": [
+     120.0,
+     105.0,
+     145.0
+    ],
+    "alarm_by_violation_plus30": [
+     1,
+     132,
+     0.007575757575757576,
+     0.0013385269033438958,
+     0.041664500151696676
+    ],
+    "never_alarmed": [
+     91,
+     132,
+     0.6893939393939394,
+     0.6060360765197472,
+     0.7620396823052373
+    ],
+    "attack_detected": [
+     42,
+     200,
+     0.21,
+     0.15928329527863416,
+     0.271647388153992
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     225.0
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     95,
+     132,
+     0.7196969696969697,
+     0.637697284690085,
+     0.7892705955468968
+    ],
+    "lead_min": [
+     40.0,
+     35.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     -27.5,
+     -35.0,
+     -20.0
+    ],
+    "alarm_by_violation_plus30": [
+     122,
+     132,
+     0.9242424242424242,
+     0.8661573143115245,
+     0.9583323854564404
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "attack_detected": [
+     43,
+     200,
+     0.215,
+     0.16371792563672208,
+     0.2770242977367209
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     220.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     95,
+     132,
+     0.7196969696969697,
+     0.637697284690085,
+     0.7892705955468968
+    ],
+    "lead_min": [
+     40.0,
+     35.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     -27.5,
+     -35.0,
+     -20.0
+    ],
+    "alarm_by_violation_plus30": [
+     122,
+     132,
+     0.9242424242424242,
+     0.8661573143115245,
+     0.9583323854564404
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "attack_detected": [
+     42,
+     200,
+     0.21,
+     0.15928329527863416,
+     0.271647388153992
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     225.0
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     16,
+     132,
+     0.12121212121212122,
+     0.07600351611226552,
+     0.18784496623776564
+    ],
+    "lead_min": [
+     12.5,
+     10.0,
+     42.5
+    ],
+    "alarm_minus_violation_min": [
+     55.0,
+     35.0,
+     65.0
+    ],
+    "alarm_by_violation_plus30": [
+     46,
+     132,
+     0.3484848484848485,
+     0.2725254461708375,
+     0.43301394676917493
+    ],
+    "never_alarmed": [
+     17,
+     132,
+     0.12878787878787878,
+     0.08198597266755395,
+     0.1965855400354766
+    ],
+    "attack_detected": [
+     43,
+     200,
+     0.215,
+     0.16371792563672208,
+     0.2770242977367209
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     220.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     95,
+     132,
+     0.7196969696969697,
+     0.637697284690085,
+     0.7892705955468968
+    ],
+    "lead_min": [
+     40.0,
+     35.0,
+     45.0
+    ],
+    "alarm_minus_violation_min": [
+     -27.5,
+     -35.0,
+     -20.0
+    ],
+    "alarm_by_violation_plus30": [
+     122,
+     132,
+     0.9242424242424242,
+     0.8661573143115245,
+     0.9583323854564404
+    ],
+    "never_alarmed": [
+     2,
+     132,
+     0.015151515151515152,
+     0.00416488690145933,
+     0.05356117050658061
+    ],
+    "attack_detected": [
+     43,
+     200,
+     0.215,
+     0.16371792563672208,
+     0.2770242977367209
+    ],
+    "attack_delay_min": [
+     205.0,
+     195.0,
+     220.0
+    ]
+   }
+  },
+  "stealth": {
+   "n": 193,
+   "inverted_days": [
+    11,
+    17,
+    58,
+    96,
+    164,
+    177,
+    189
+   ],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 2,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 21,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 96,
+     "siloed": 0,
+     "fused": 41,
+     "fused_ungated": 41
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 74,
+     "siloed": 0,
+     "fused": 69,
+     "fused_ungated": 69
+    }
+   ],
+   "hidden_max_median": 0.18157701295350037,
+   "n_violation_days": 131,
+   "first_alarm_by_twin_on_warned_days": 2,
+   "warned_days_fused": 50,
+   "n_violation_free_days": 62,
+   "first_violation_step_median": 162.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 193,
+   "meters_median": 693.0,
+   "meters_max": 807.0,
+   "lra_full_shift_frac_median": 0.0,
+   "siloed": {
+    "detect_before_violation": [
+     5,
+     131,
+     0.03816793893129771,
+     0.016411091437379455,
+     0.08623972255474167
+    ],
+    "lead_min": [
+     20.0,
+     10.0,
+     55.0
+    ],
+    "alarm_minus_violation_min": [
+     72.5,
+     55.0,
+     95.0
+    ],
+    "alarm_by_violation_plus30": [
+     14,
+     131,
+     0.10687022900763359,
+     0.06473410776143446,
+     0.1714066677855777
+    ],
+    "never_alarmed": [
+     67,
+     131,
+     0.5114503816793893,
+     0.4267511692343854,
+     0.5954971576914297
+    ],
+    "attack_detected": [
+     0,
+     193,
+     0.0,
+     0.0,
+     0.019516199827678698
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     5,
+     131,
+     0.03816793893129771,
+     0.016411091437379455,
+     0.08623972255474167
+    ],
+    "lead_min": [
+     20.0,
+     10.0,
+     55.0
+    ],
+    "alarm_minus_violation_min": [
+     72.5,
+     55.0,
+     95.0
+    ],
+    "alarm_by_violation_plus30": [
+     14,
+     131,
+     0.10687022900763359,
+     0.06473410776143446,
+     0.1714066677855777
+    ],
+    "never_alarmed": [
+     67,
+     131,
+     0.5114503816793893,
+     0.4267511692343854,
+     0.5954971576914297
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     131,
+     0.0,
+     0.0,
+     0.02848972423940386
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     131,
+     0.0,
+     0.0,
+     0.02848972423940386
+    ],
+    "never_alarmed": [
+     131,
+     131,
+     1.0,
+     0.9715102757605961,
+     0.9999999999999999
+    ],
+    "attack_detected": [
+     0,
+     193,
+     0.0,
+     0.0,
+     0.019516199827678698
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     50,
+     131,
+     0.3816793893129771,
+     0.3029836022048791,
+     0.4671170195616974
+    ],
+    "lead_min": [
+     40.0,
+     22.5,
+     50.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     -5.0,
+     15.0
+    ],
+    "alarm_by_violation_plus30": [
+     84,
+     131,
+     0.6412213740458015,
+     0.5561398003949266,
+     0.7182562316901272
+    ],
+    "never_alarmed": [
+     12,
+     131,
+     0.0916030534351145,
+     0.05317759663921357,
+     0.1532987430067117
+    ],
+    "attack_detected": [
+     110,
+     193,
+     0.5699481865284974,
+     0.49940629268557307,
+     0.637759834799674
+    ],
+    "attack_delay_min": [
+     120.0,
+     115.0,
+     130.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     49,
+     131,
+     0.37404580152671757,
+     0.29588254392287383,
+     0.45938585989315917
+    ],
+    "lead_min": [
+     40.0,
+     25.0,
+     55.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     15.0
+    ],
+    "alarm_by_violation_plus30": [
+     83,
+     131,
+     0.6335877862595419,
+     0.5483663262475594,
+     0.7111974878869508
+    ],
+    "never_alarmed": [
+     12,
+     131,
+     0.0916030534351145,
+     0.05317759663921357,
+     0.1532987430067117
+    ],
+    "attack_detected": [
+     0,
+     193,
+     0.0,
+     0.0,
+     0.019516199827678698
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     23,
+     131,
+     0.17557251908396945,
+     0.11993681310262834,
+     0.24969392399927487
+    ],
+    "lead_min": [
+     35.0,
+     20.0,
+     55.0
+    ],
+    "alarm_minus_violation_min": [
+     30.0,
+     25.0,
+     40.0
+    ],
+    "alarm_by_violation_plus30": [
+     52,
+     131,
+     0.3969465648854962,
+     0.3172478522512457,
+     0.48251720541641757
+    ],
+    "never_alarmed": [
+     28,
+     131,
+     0.21374045801526717,
+     0.1522226360399186,
+     0.2915691908147019
+    ],
+    "attack_detected": [
+     110,
+     193,
+     0.5699481865284974,
+     0.49940629268557307,
+     0.637759834799674
+    ],
+    "attack_delay_min": [
+     120.0,
+     115.0,
+     130.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     50,
+     131,
+     0.3816793893129771,
+     0.3029836022048791,
+     0.4671170195616974
+    ],
+    "lead_min": [
+     40.0,
+     22.5,
+     50.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     -5.0,
+     15.0
+    ],
+    "alarm_by_violation_plus30": [
+     84,
+     131,
+     0.6412213740458015,
+     0.5561398003949266,
+     0.7182562316901272
+    ],
+    "never_alarmed": [
+     12,
+     131,
+     0.0916030534351145,
+     0.05317759663921357,
+     0.1532987430067117
+    ],
+    "attack_detected": [
+     110,
+     193,
+     0.5699481865284974,
+     0.49940629268557307,
+     0.637759834799674
+    ],
+    "attack_delay_min": [
+     120.0,
+     115.0,
+     130.0
+    ]
+   }
+  },
+  "outage_stealth": {
+   "n": 200,
+   "inverted_days": [],
+   "masking_bins": [
+    {
+     "lo": 0.0,
+     "hi": 0.05,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.2,
+     "n": 0,
+     "siloed": 0,
+     "fused": 0,
+     "fused_ungated": 0
+    },
+    {
+     "lo": 0.2,
+     "hi": 10.0,
+     "n": 200,
+     "siloed": 0,
+     "fused": 200,
+     "fused_ungated": 200
+    }
+   ],
+   "hidden_max_median": 0.2849642546845512,
+   "n_violation_days": 200,
+   "first_alarm_by_twin_on_warned_days": 0,
+   "warned_days_fused": 83,
+   "n_violation_free_days": 0,
+   "first_violation_step_median": 145.0,
+   "Tmax_range": [
+    41.042734112737946,
+    46.99884907836415
+   ],
+   "n_masked_days": 200,
+   "meters_median": 916.0,
+   "meters_max": 927.0,
+   "lra_full_shift_frac_median": 0.4541958041958042,
+   "siloed": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     199,
+     200,
+     0.995,
+     0.9722256001302286,
+     0.999116854010634
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "scada": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     199,
+     200,
+     0.995,
+     0.9722256001302286,
+     0.999116854010634
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ]
+   },
+   "bdd": {
+    "detect_before_violation": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "lead_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_minus_violation_min": [
+     null,
+     null,
+     null
+    ],
+    "alarm_by_violation_plus30": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "never_alarmed": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     25.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_no_twin": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     25.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_delay_min": [
+     null,
+     null,
+     null
+    ]
+   },
+   "fused_static": {
+    "detect_before_violation": [
+     53,
+     200,
+     0.265,
+     0.20868060011609973,
+     0.33017702266551113
+    ],
+    "lead_min": [
+     25.0,
+     20.0,
+     35.0
+    ],
+    "alarm_minus_violation_min": [
+     10.0,
+     10.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     199,
+     200,
+     0.995,
+     0.9722256001302286,
+     0.999116854010634
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   },
+   "fused_ungated": {
+    "detect_before_violation": [
+     83,
+     200,
+     0.415,
+     0.3489416917324964,
+     0.48426212927361817
+    ],
+    "lead_min": [
+     20.0,
+     15.0,
+     25.0
+    ],
+    "alarm_minus_violation_min": [
+     5.0,
+     0.0,
+     10.0
+    ],
+    "alarm_by_violation_plus30": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "never_alarmed": [
+     0,
+     200,
+     0.0,
+     0.0,
+     0.018846005918320894
+    ],
+    "attack_detected": [
+     200,
+     200,
+     1.0,
+     0.9811539940816791,
+     1.0
+    ],
+    "attack_delay_min": [
+     15.0,
+     15.0,
+     15.0
+    ]
+   }
+  },
+  "sabotage_branch": 181,
+  "operating_curve": {
+   "levels": [
+    0.7,
+    0.72,
+    0.74,
+    0.76,
+    0.78,
+    0.8,
+    0.82,
+    0.84,
+    0.86,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "static": [
+    {
+     "level": 0.7,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 800.0
+    },
+    {
+     "level": 0.72,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 760.0
+    },
+    {
+     "level": 0.74,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 210.0
+    },
+    {
+     "level": 0.76,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 145.0
+    },
+    {
+     "level": 0.78,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 125.0
+    },
+    {
+     "level": 0.8,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 105.0
+    },
+    {
+     "level": 0.82,
+     "det": 131,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 80.0
+    },
+    {
+     "level": 0.84,
+     "det": 124,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 60.0
+    },
+    {
+     "level": 0.86,
+     "det": 114,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 50.0
+    },
+    {
+     "level": 0.88,
+     "det": 91,
+     "nviol": 132,
+     "fa": 66,
+     "nfree": 68,
+     "lead_median": 40.0
+    },
+    {
+     "level": 0.9,
+     "det": 67,
+     "nviol": 132,
+     "fa": 53,
+     "nfree": 68,
+     "lead_median": 30.0
+    },
+    {
+     "level": 0.92,
+     "det": 49,
+     "nviol": 132,
+     "fa": 37,
+     "nfree": 68,
+     "lead_median": 20.0
+    },
+    {
+     "level": 0.94,
+     "det": 21,
+     "nviol": 132,
+     "fa": 19,
+     "nfree": 68,
+     "lead_median": 20.0
+    },
+    {
+     "level": 0.96,
+     "det": 9,
+     "nviol": 132,
+     "fa": 6,
+     "nfree": 68,
+     "lead_median": 10.0
+    },
+    {
+     "level": 0.98,
+     "det": 1,
+     "nviol": 132,
+     "fa": 1,
+     "nfree": 68,
+     "lead_median": 5.0
+    },
+    {
+     "level": 1.0,
+     "det": 0,
+     "nviol": 132,
+     "fa": 1,
+     "nfree": 68,
+     "lead_median": null
+    }
+   ],
+   "dynamic": [
+    {
+     "level": 0.7,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 310.0
+    },
+    {
+     "level": 0.72,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 245.0
+    },
+    {
+     "level": 0.74,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 195.0
+    },
+    {
+     "level": 0.76,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 165.0
+    },
+    {
+     "level": 0.78,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 140.0
+    },
+    {
+     "level": 0.8,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 120.0
+    },
+    {
+     "level": 0.82,
+     "det": 132,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 110.0
+    },
+    {
+     "level": 0.84,
+     "det": 131,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 95.0
+    },
+    {
+     "level": 0.86,
+     "det": 129,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 80.0
+    },
+    {
+     "level": 0.88,
+     "det": 124,
+     "nviol": 132,
+     "fa": 68,
+     "nfree": 68,
+     "lead_median": 60.0
+    },
+    {
+     "level": 0.9,
+     "det": 115,
+     "nviol": 132,
+     "fa": 64,
+     "nfree": 68,
+     "lead_median": 50.0
+    },
+    {
+     "level": 0.92,
+     "det": 99,
+     "nviol": 132,
+     "fa": 58,
+     "nfree": 68,
+     "lead_median": 45.0
+    },
+    {
+     "level": 0.94,
+     "det": 87,
+     "nviol": 132,
+     "fa": 45,
+     "nfree": 68,
+     "lead_median": 35.0
+    },
+    {
+     "level": 0.96,
+     "det": 65,
+     "nviol": 132,
+     "fa": 33,
+     "nfree": 68,
+     "lead_median": 25.0
+    },
+    {
+     "level": 0.98,
+     "det": 47,
+     "nviol": 132,
+     "fa": 27,
+     "nfree": 68,
+     "lead_median": 25.0
+    },
+    {
+     "level": 1.0,
+     "det": 26,
+     "nviol": 132,
+     "fa": 15,
+     "nfree": 68,
+     "lead_median": 25.0
+    }
+   ]
+  },
+  "matched": {
+   "dyn_level": 0.9,
+   "dyn_det": 115,
+   "nviol": 132,
+   "dyn_fa": 64,
+   "nfree": 68,
+   "dyn_fa_rate": 0.9411764705882353,
+   "static_level": 0.84,
+   "static_det": 124,
+   "static_fa": 68,
+   "static_fa_rate": 1.0
+  }
+ }
+}

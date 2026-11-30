@@ -1,0 +1,26 @@
+{
+ "case14": {
+  "days": 200,
+  "masking_introduced_alarm": 165,
+  "masking_brought_forward": 32,
+  "same_time": 2,
+  "later_or_lost": 1,
+  "no_alarm_either": 0
+ },
+ "case30": {
+  "days": 200,
+  "masking_introduced_alarm": 176,
+  "masking_brought_forward": 23,
+  "same_time": 1,
+  "later_or_lost": 0,
+  "no_alarm_either": 0
+ },
+ "case118": {
+  "days": 200,
+  "masking_introduced_alarm": 196,
+  "masking_brought_forward": 4,
+  "same_time": 0,
+  "later_or_lost": 0,
+  "no_alarm_either": 0
+ }
+}

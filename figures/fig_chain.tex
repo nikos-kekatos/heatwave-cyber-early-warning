@@ -1,0 +1,44 @@
+\definecolor{fgdark}{HTML}{262626}\definecolor{fglight}{HTML}{A6A6A6}\definecolor{fgmid}{HTML}{4D4D4D}%
+\definecolor{fgshade}{HTML}{EBEBEB}\definecolor{fggrid}{HTML}{E3E3E3}\definecolor{fgsub}{HTML}{4A4A4A}%
+\centering
+\resizebox{0.92\linewidth}{!}{%
+\begin{tikzpicture}[x=0.15cm, y=0.15cm, font=\normalfont,
+  bx/.style={draw=fgdark, rounded corners=1.5pt, line width=0.5pt, fill=white},
+  ar/.style={-{Stealth[length=4pt]}, line width=0.5pt, draw=fgdark},
+  ds/.style={dash pattern=on 3pt off 1.5pt},
+  ttl/.style={font=\bfseries\small},
+  sub/.style={font=\footnotesize, text=fgsub},
+  badge/.style={circle, fill=black, text=white, font=\bfseries\footnotesize, inner sep=1.2pt, minimum size=11pt}]
+% stage labels
+\foreach \x/\n/\t in {10.25/1/Measure, 37/2/Process, 66/3/Monitor, 94.25/4/Alert}{
+  \node[badge] (b\n) at (\x-5.2,44) {\n};
+  \node[anchor=west, font=\bfseries\small] at ([xshift=1pt]b\n.east) {\t};}
+% sources and processing
+\foreach \y/\a/\as/\b/\bs in {30/SCADA/every 5 min/State estimator/estimate{,} residual,
+                               16.5/Weather forecast/air temperature/Line rating/heat-adjusted (2),
+                               3/Topology and load/network model/Digital twin/forecast power flow}{
+  \draw[bx] (-0.5,\y) rectangle (21,\y+9);
+  \node[ttl] at (10.25,\y+5.9) {\a}; \node[sub] at (10.25,\y+2.7) {\as};
+  \draw[bx] (27,\y) rectangle (47,\y+9);
+  \node[ttl] at (37,\y+5.9) {\b}; \node[sub] at (37,\y+2.7) {\bs};
+  \draw[ar] (21,\y+4.5) -- (27,\y+4.5);}
+\draw[ar] (21,18.5) -- (24,18.5) |- (27,9.5);
+% siloed path
+\draw[bx, ds] (53,33) rectangle (79,40.5);
+\node[ttl] at (66,38.3) {Siloed rules}; \node[sub] at (66,35.0) {static limit, bad-data test};
+\draw[ar, ds] (47,36.75) -- (53,36.75);
+\draw[bx, ds] (83.5,33) rectangle (105,40.5);
+\node[ttl] at (94.25,38.3) {Separate alarms}; \node[sub] at (94.25,35.0) {to separate teams};
+\draw[ar, ds] (79,36.75) -- (83.5,36.75);
+% fused monitor
+\draw[bx, fill=fgshade] (53,1) rectangle (79,30);
+\node[ttl] at (66,27) {Fused STL monitor};
+\foreach \i/\t in {0/thermal limit (3), 1/voltage band (4), 2/residual test (5), 3/twin consistency (6)}{
+  \draw[bx, line width=0.4pt] (55.5,20.6-4.6*\i) rectangle (76.5,24.4-4.6*\i);
+  \node[font=\footnotesize] at (66,22.5-4.6*\i) {\t};}
+\node[sub, align=center] at (66,3.6) {current alarm margin};
+\draw[ar] (47,32.5) -- (50,32.5) |- (53,26.5); \draw[ar] (47,21) -- (53,21); \draw[ar] (47,7.5) -- (53,7.5);
+\draw[bx] (83.5,11.5) rectangle (105,19);
+\node[ttl] at (94.25,16.8) {One alarm}; \node[sub] at (94.25,13.5) {with its margin};
+\draw[ar] (79,15.25) -- (83.5,15.25);
+\end{tikzpicture}}

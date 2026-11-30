@@ -1,0 +1,25 @@
+\definecolor{fgdark}{HTML}{262626}\definecolor{fglight}{HTML}{A6A6A6}\definecolor{fgmid}{HTML}{4D4D4D}%
+\definecolor{fgshade}{HTML}{EBEBEB}\definecolor{fggrid}{HTML}{E3E3E3}\definecolor{fgsub}{HTML}{4A4A4A}%
+\centering
+\begin{tikzpicture}
+\begin{axis}[name=ax0,  width=0.5\linewidth, height=4.4cm, xmin=-2, xmax=102, ymin=-2, ymax=102,
+  title={14-bus}, title style={font=\footnotesize, yshift=-4pt}, xlabel={alarm days without violation (\%)}, ylabel={violation days warned (\%)}, legend style={at={(0.97,0.04)}, anchor=south east, draw=none, fill=white, font=\footnotesize, row sep=-2pt}, legend cell align=left,
+  grid=both, major grid style={fggrid}, axis line style={fgmid}, tick style={fgmid}, ticklabel style={font=\footnotesize},
+  label style={font=\footnotesize}]
+\addplot[fglight, mark=square*, mark size=1.3pt, line width=1pt] coordinates {(100,100) (100,100) (100,100) (100,100) (100,100) (100,100) (79.78,86.36) (42.13,72.73) (10.67,18.18) (2.247,0) (0,0) (0,0) (0,0) (0,0) (0,0) (0,0)};
+\addlegendentry{static rating}
+\addplot[only marks, mark=o, mark size=3pt, fglight, line width=0.9pt, forget plot] coordinates {(0,0)};
+\addplot[fgdark, mark=*, mark size=1.3pt, line width=1pt] coordinates {(100,100) (100,100) (100,100) (100,100) (100,100) (100,100) (96.07,100) (84.27,100) (70.79,100) (56.18,95.45) (35.96,77.27) (23.6,68.18) (14.61,40.91) (7.303,18.18) (2.247,9.091) (0.5618,0)};
+\addlegendentry{ambient-adjusted}
+\addplot[only marks, mark=o, mark size=3pt, fgdark, line width=0.9pt, forget plot] coordinates {(35.96,77.27)};
+\end{axis}
+\begin{axis}[name=ax1, at={($(ax0.east)+(0.4cm,0)$)}, anchor=west, width=0.5\linewidth, height=4.4cm, xmin=-2, xmax=102, ymin=-2, ymax=102,
+  title={118-bus}, title style={font=\footnotesize, yshift=-4pt}, xlabel={alarm days without violation (\%)}, yticklabels={}, 
+  grid=both, major grid style={fggrid}, axis line style={fgmid}, tick style={fgmid}, ticklabel style={font=\footnotesize},
+  label style={font=\footnotesize}]
+\addplot[fglight, mark=square*, mark size=1.3pt, line width=1pt] coordinates {(100,100) (100,100) (100,100) (100,100) (100,100) (100,100) (100,99.24) (100,93.94) (100,86.36) (97.06,68.94) (77.94,50.76) (54.41,37.12) (27.94,15.91) (8.824,6.818) (1.471,0.7576) (1.471,0)};
+\addplot[only marks, mark=o, mark size=3pt, fglight, line width=0.9pt, forget plot] coordinates {(77.94,50.76)};
+\addplot[fgdark, mark=*, mark size=1.3pt, line width=1pt] coordinates {(100,100) (100,100) (100,100) (100,100) (100,100) (100,100) (100,100) (100,99.24) (100,97.73) (100,93.94) (94.12,87.12) (85.29,75) (66.18,65.91) (48.53,49.24) (39.71,35.61) (22.06,19.7)};
+\addplot[only marks, mark=o, mark size=3pt, fgdark, line width=0.9pt, forget plot] coordinates {(94.12,87.12)};
+\end{axis}
+\end{tikzpicture}
